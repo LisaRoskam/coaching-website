@@ -17,6 +17,5 @@ Cloudflare Pages settings:
 ## Still to do
 
 - Replace the email link on "Choose a time" with the booking page link once it exists
-- Set up hello@lisaroskam.com (Cloudflare Email Routing)
-- Add the women's page, the Writing section and articles
+- Add the Writing section and articles
 - Turn on testimonials once there are real quotes
